@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-13T14:27:51.340Z",
+ "generated": "2026-12-04T01:57:22.313Z",
  "source": "backfill of weekly_*.html",
  "tips": [
   {
@@ -2183,6 +2183,66 @@
    "claude_prompt": "How would you extend this SEQUENCE-based shift roster to calculate which specific dates fall within 'days on' and 'days off' periods? Walk through the logic needed to determine if a given date in the grid is a working day based on the start date and the cycling ratio, then explain how that calculation would integrate with conditional formatting rules.",
    "focus_match": true,
    "category": "Dynamic Arrays & LAMBDA"
+  },
+  {
+   "id": "2026-11-09-interactive-canvas-in-excel-with-html-javascript-for-dynamic",
+   "weeklyId": "2026-11-09",
+   "date": "2026-11-15",
+   "authorKey": "info@xelplus.com",
+   "authorName": "Leila at XelPlus",
+   "authorBrand": "Leila at XelPlus (info@xelplus.com)",
+   "title": "Interactive Canvas in Excel with HTML/JavaScript for Dynamic Dashboards",
+   "summary": "Excel's new interactive canvas feature allows users to build dynamic dashboards using HTML and JavaScript embedded on a dedicated sheet, enabling functionality beyond standard Excel like sliders, Gantt charts with dependencies, bar chart races, and cross-sheet data aggregation without manual setup. Copilot can generate these canvases from natural language descriptions, creating highly interactive reporting interfaces that operate as embedded web pages rather than traditional spreadsheet formulas.",
+   "youtube_url": "https://www.youtube.com/watch?v=N-Fj9h6Detw",
+   "article_url": null,
+   "claude_prompt": "How does Excel's interactive canvas feature differ architecturally from VBA and Office Scripts for building dashboard interactivity, and what are the technical limitations and advantages of using HTML/JavaScript-based canvases versus formula-driven or scripting approaches for real-time data visualization updates?",
+   "focus_match": false,
+   "category": "AI & Python in Excel"
+  },
+  {
+   "id": "2026-11-16-combining-multiple-files-in-power-query-with-m-functions",
+   "weeklyId": "2026-11-16",
+   "date": "2026-11-20",
+   "authorKey": "exceloffthegrid",
+   "authorName": "Mark Proctor",
+   "authorBrand": "Excel Off The Grid",
+   "title": "Combining Multiple Files in Power Query with M Functions",
+   "summary": "Demonstrates an alternative to Power Query's default Combine Files feature that consolidates file merging into a single query using M functions like Excel.Workbook, Table.Combine, and Table.TransformColumns instead of generating four helper queries. This approach reduces query clutter and provides more direct control over the consolidation process.",
+   "youtube_url": "https://www.youtube.com/watch?v=RqthsxvfqOU",
+   "article_url": "https://exceloffthegrid.com/dont-trust-data-validation/",
+   "claude_prompt": "In Power Query M, what is the functional difference between using the Combine Files UI wizard versus manually constructing a query with Excel.Workbook and Table.Combine? How does Table.TransformColumns optimize the transformation of multiple file contents, and what are the trade-offs in maintainability and flexibility?",
+   "focus_match": true,
+   "category": "Power Query & ETL"
+  },
+  {
+   "id": "2026-11-16-task-tracker-with-dynamic-calendar-synchronization",
+   "weeklyId": "2026-11-16",
+   "date": "2026-11-19",
+   "authorKey": "myonlinetraininghub",
+   "authorName": "Mynda Treacy",
+   "authorBrand": "MyOnlineTrainingHub",
+   "title": "Task Tracker with Dynamic Calendar Synchronization",
+   "summary": "An Excel template that links a task list to a calendar view, automatically updating calendar dates when task due dates change and removing completed tasks from the schedule. The system sorts remaining tasks by due date and highlights overdue items in the tracker.",
+   "youtube_url": "https://clicks.aweber.com/y/ct/?l=uhC8&m=gkt72G_jc5VR.Zj&b=lgwIjX4.tynda8JfeBexyg",
+   "article_url": "https://www.myonlinetraininghub.com/excel-assignment-or-task-tracker?awt_a=f2Zj&awt_l=uhC8&awt_m=gkt72G_jc5VR.Zj&utm_source=aweber&utm_medium=email&utm_campaign=this-free-excel-template-replaces-expensive-task-management-apps",
+   "claude_prompt": "What formula or approach would you recommend for automatically synchronizing task due dates from a lookup table into calendar cells, and what method would efficiently hide or remove calendar entries for completed tasks while maintaining date sorting?",
+   "focus_match": false,
+   "category": "Formulas & Functions"
+  },
+  {
+   "id": "2026-11-16-unusual-excel-functions-for-error-detection-and-automation",
+   "weeklyId": "2026-11-16",
+   "date": "2026-11-17",
+   "authorKey": "myonlinetraininghub",
+   "authorName": "Mynda Treacy",
+   "authorBrand": "MyOnlineTrainingHub",
+   "title": "Unusual Excel Functions for Error Detection and Automation",
+   "summary": "This educational overview covers 10 overlooked Excel functions that address common spreadsheet problems: CONVERT handles unit conversions across measurement types (distance, weight, temperature, volume), and FORMULATEXT exposes underlying formulas as text to detect when formulas have been accidentally overwritten. These functions help prevent silent errors and automate routine tasks that would otherwise require manual intervention.",
+   "youtube_url": "https://clicks.aweber.com/y/ct/?l=uhC8&m=h4KormV2I5VR.Zj&b=oy7gjRc3W_SLk5mydik4Sw",
+   "article_url": "https://www.myonlinetraininghub.com/unusual-excel-functions-that-solve-everyday-spreadsheet-problems",
+   "claude_prompt": "An Excel Table contains sales data with distances in miles and customer regions. How would you use CONVERT with structured references (@ notation) to create a dynamic conversion column that works with any measurement unit pair stored in adjacent columns, and what error handling would you recommend for unrecognized unit codes?",
+   "focus_match": false,
+   "category": "Office Scripts & Automation"
   }
  ]
 }
