@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T01:57:22.313Z",
+ "generated": "2026-12-05T01:00:04.353Z",
  "source": "backfill of weekly_*.html",
  "tips": [
   {
@@ -2242,6 +2242,21 @@
    "article_url": "https://www.myonlinetraininghub.com/unusual-excel-functions-that-solve-everyday-spreadsheet-problems",
    "claude_prompt": "An Excel Table contains sales data with distances in miles and customer regions. How would you use CONVERT with structured references (@ notation) to create a dynamic conversion column that works with any measurement unit pair stored in adjacent columns, and what error handling would you recommend for unrecognized unit codes?",
    "focus_match": false,
+   "category": "Office Scripts & Automation"
+  },
+  {
+   "id": "2026-11-30-dynamic-chart-range-management-with-vba-automation",
+   "weeklyId": "2026-11-30",
+   "date": "2026-12-04",
+   "authorKey": "exceloffthegrid",
+   "authorName": "Mark Proctor",
+   "authorBrand": "Excel Off The Grid",
+   "title": "Dynamic Chart Range Management with VBA Automation",
+   "summary": "Techniques for creating Excel charts that automatically expand and update when data is added, addressing the limitation where complex charts lose dynamic behavior. The video demonstrates both manual methods and VBA macros to maintain chart range integrity as datasets grow.",
+   "youtube_url": "https://www.youtube.com/watch?v=SvVfyss-emc",
+   "article_url": null,
+   "claude_prompt": "In Excel, when charts are based on simple dynamic arrays they auto-expand, but complex charts lose this behavior. What are the technical approaches to maintaining dynamic range references in charts, and how would you structure a VBA macro to programmatically update chart data ranges when source data changes?",
+   "focus_match": true,
    "category": "Office Scripts & Automation"
   }
  ]
