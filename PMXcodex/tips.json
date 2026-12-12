@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:00:04.353Z",
+ "generated": "2026-12-12T01:00:15.303Z",
  "source": "backfill of weekly_*.html",
  "tips": [
   {
@@ -2258,6 +2258,36 @@
    "claude_prompt": "In Excel, when charts are based on simple dynamic arrays they auto-expand, but complex charts lose this behavior. What are the technical approaches to maintaining dynamic range references in charts, and how would you structure a VBA macro to programmatically update chart data ranges when source data changes?",
    "focus_match": true,
    "category": "Office Scripts & Automation"
+  },
+  {
+   "id": "2026-11-30-power-query-file-path-resolution-for-shared-workbooks",
+   "weeklyId": "2026-11-30",
+   "date": "2026-12-06",
+   "authorKey": "info@xelplus.com",
+   "authorName": "Leila at XelPlus",
+   "authorBrand": "Leila at XelPlus (info@xelplus.com)",
+   "title": "Power Query File Path Resolution for Shared Workbooks",
+   "summary": "Power Query connections using local file paths fail when other users or devices attempt to refresh, because the query stores machine-specific paths rather than shareable URLs. The fix involves connecting to files on SharePoint/OneDrive using web-based URLs instead of local file references, ensuring queries work across multiple devices and users.",
+   "youtube_url": "https://www.youtube.com/watch?v=3zXlWK8c57E",
+   "article_url": null,
+   "claude_prompt": "In Power Query, when connecting to Excel or CSV files stored on SharePoint or OneDrive, what is the technical difference between using 'Get Data > From File' with a local path versus connecting via a web URL, and why does the local path approach cause 'refresh failed' errors for other users?",
+   "focus_match": true,
+   "category": "Power Query & ETL"
+  },
+  {
+   "id": "2026-12-07-rich-data-types-with-custom-functions",
+   "weeklyId": "2026-12-07",
+   "date": "2026-12-11",
+   "authorKey": "exceloffthegrid",
+   "authorName": "Mark Proctor",
+   "authorBrand": "Excel Off The Grid",
+   "title": "Rich Data Types with Custom Functions",
+   "summary": "Microsoft introduced 11 new functions that enable users to create, edit, and manipulate Rich Data Types directly in Excel formulas. Rich Data Types allow a single cell value to contain multiple nested pieces of information (e.g., a name containing associated image, DOB, address), and these new functions enable programmatic control including nesting Data Types within other Data Types and storing arrays of values.",
+   "youtube_url": "https://www.youtube.com/watch?v=E2lwNLxhWB4",
+   "article_url": "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/build-your-own-data-types-right-in-the-excel-grid/4578064",
+   "claude_prompt": "Explain how the 11 new Rich Data Type functions in Excel differ from traditional structured references and array formulas in terms of data organization capabilities. What are the architectural implications of nesting Data Types within Data Types and storing arrays as Data Type values, and how might this change workbook design patterns?",
+   "focus_match": true,
+   "category": "Formatting & UI"
   }
  ]
 }
