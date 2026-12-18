@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T01:00:15.303Z",
+ "generated": "2026-12-18T02:01:55.912Z",
  "source": "backfill of weekly_*.html",
  "tips": [
   {
@@ -2288,6 +2288,51 @@
    "claude_prompt": "Explain how the 11 new Rich Data Type functions in Excel differ from traditional structured references and array formulas in terms of data organization capabilities. What are the architectural implications of nesting Data Types within Data Types and storing arrays as Data Type values, and how might this change workbook design patterns?",
    "focus_match": true,
    "category": "Formatting & UI"
+  },
+  {
+   "id": "2026-12-07-formatnumber-function-for-formula-based-number-formatting",
+   "weeklyId": "2026-12-07",
+   "date": "2026-12-13",
+   "authorKey": "info@xelplus.com",
+   "authorName": "Leila at XelPlus",
+   "authorBrand": "Leila at XelPlus (info@xelplus.com)",
+   "title": "FORMATNUMBER function for formula-based number formatting",
+   "summary": "FORMATNUMBER is a new Excel function that applies number formatting codes within formulas while preserving the numeric value, unlike TEXT which converts to text. It enables dynamic formatting of formula results (especially useful with FILTER and other dynamic array functions) using custom format codes like \"#,##0\" or \"#,K\" without cell-level format interference.",
+   "youtube_url": null,
+   "article_url": "https://www.xelplus.com/smart-uses-of-custom-formatting/",
+   "claude_prompt": "Explain the technical difference between using TEXT() and FORMATNUMBER() to format numbers in formulas. Why does FORMATNUMBER preserve numeric properties while TEXT converts to text, and what are the downstream implications for calculations and aggregations in dependent formulas?",
+   "focus_match": true,
+   "category": "Dynamic Arrays & LAMBDA"
+  },
+  {
+   "id": "2026-12-14-database-functions-for-multi-criteria-aggregation",
+   "weeklyId": "2026-12-14",
+   "date": "2026-12-17",
+   "authorKey": "myonlinetraininghub",
+   "authorName": "Mynda Treacy",
+   "authorBrand": "MyOnlineTrainingHub",
+   "title": "Database Functions for Multi-Criteria Aggregation",
+   "summary": "Database functions (DSUM, DAVERAGE, DCOUNT, etc.) provide an alternative to SUMIFS for handling complex multi-criteria calculations with greater flexibility, particularly for AND/OR logic combinations. These functions use a criteria range structure rather than inline criteria parameters, making them more adaptable for dynamic or complex filtering scenarios.",
+   "youtube_url": "https://clicks.aweber.com/y/ct/?l=uhC8&m=f.p0mKOZX5VR.Zj&b=ac3twm6damOP5nhvy15d5w",
+   "article_url": "https://www.myonlinetraininghub.com/easy-excel-database-functions?awt_a=f2Zj&awt_l=uhC8&awt_m=f.p0mKOZX5VR.Zj&utm_source=aweber&utm_medium=email&utm_campaign=the-excel-functions-almost-everyone-overlooks-better-than-sumifs",
+   "claude_prompt": "Compare the performance and use-case advantages of database functions (DSUM, DAVERAGE, DCOUNT) versus SUMIFS for multi-criteria aggregation. When would you recommend database functions to an advanced Excel user, and what limitations do they have compared to modern dynamic array formulas?",
+   "focus_match": false,
+   "category": "Formulas & Functions"
+  },
+  {
+   "id": "2026-12-14-spilled-range-operator-for-dynamic-references",
+   "weeklyId": "2026-12-14",
+   "date": "2026-12-15",
+   "authorKey": "myonlinetraininghub",
+   "authorName": "Mynda Treacy",
+   "authorBrand": "MyOnlineTrainingHub",
+   "title": "Spilled Range Operator (#) for Dynamic References",
+   "summary": "The hash symbol (#) operator references an entire spill range from a dynamic array formula, allowing dependent formulas and data validation to automatically expand when the source array grows or shrinks. This enables cascading dropdowns, linked calculations, and filtered lists that maintain integrity without manual updating.",
+   "youtube_url": "https://clicks.aweber.com/y/ct/?l=uhC8&m=is9HYCoMj5VR.Zj&b=OKKZbevdaxn1KpG9_bv1Tg",
+   "article_url": "https://www.myonlinetraininghub.com/how-to-use-the-hash-symbol-in-excel-formulas?awt_a=f2Zj&awt_l=uhC8&awt_m=is9HYCoMj5VR.Zj&utm_source=aweber&utm_medium=email&utm_campaign=three-ways-to-use-the-hash-sign-in-excel",
+   "claude_prompt": "Explain the technical difference between referencing a spill anchor cell directly (e.g., =E7) versus using the spilled range operator (=E7#) in nested formulas. How does the hash operator interact with volatile functions like UNIQUE or XLOOKUP when used in Data Validation source arguments, and what are the performance implications of chaining multiple formulas that each use the # operator?",
+   "focus_match": true,
+   "category": "Dynamic Arrays & LAMBDA"
   }
  ]
 }
