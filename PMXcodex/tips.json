@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T02:01:55.912Z",
+ "generated": "2026-12-19T01:00:04.126Z",
  "source": "backfill of weekly_*.html",
  "tips": [
   {
@@ -2333,6 +2333,21 @@
    "claude_prompt": "Explain the technical difference between referencing a spill anchor cell directly (e.g., =E7) versus using the spilled range operator (=E7#) in nested formulas. How does the hash operator interact with volatile functions like UNIQUE or XLOOKUP when used in Data Validation source arguments, and what are the performance implications of chaining multiple formulas that each use the # operator?",
    "focus_match": true,
    "category": "Dynamic Arrays & LAMBDA"
+  },
+  {
+   "id": "2026-12-14-small-multiples-charts-for-line-chart-comparison",
+   "weeklyId": "2026-12-14",
+   "date": "2026-12-18",
+   "authorKey": "exceloffthegrid",
+   "authorName": "Mark Proctor",
+   "authorBrand": "Excel Off The Grid",
+   "title": "Small Multiples Charts for Line Chart Comparison",
+   "summary": "Small multiples charts break down overlapping line charts into separate mini-charts arranged in a grid, allowing easier trend comparison across categories. The technique uses standard Excel chart objects arranged dynamically, automatically expanding or contracting as underlying data changes without requiring a built-in chart type.",
+   "youtube_url": "https://www.youtube.com/watch?v=vrFU5bzrUBA",
+   "article_url": null,
+   "claude_prompt": "How would you construct a fully dynamic small multiples chart system in Excel that automatically creates and positions individual chart objects based on the number of categories in the source data, while maintaining responsive formatting as data rows are added or removed?",
+   "focus_match": false,
+   "category": "Charts & Visualization"
   }
  ]
 }
